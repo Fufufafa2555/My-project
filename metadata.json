@@ -1,0 +1,6 @@
+{
+  "name": "KM Manager files",
+  "description": "Advanced Android file manager, archive manager, code & hex editor, media player, PDF & Office viewer, APK analyzer, DEX/ELF/Smali & resource editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">KM Manager files</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_archive">Archive</string>
+    <string name="nav_apk">APK Studio</string>
+    <string name="nav_hex">Hex</string>
+    <string name="nav_media">Media Player</string>
+    <string name="nav_docs">Document Viewer</string>
+    <string name="nav_image_batch">Batch Image</string>
+    <string name="nav_bg_remover">Remove BG</string>
+    <string name="nav_optimizer">RAM &amp; Cache</string>
+    <string name="nav_bloatware">Bloatware</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_theme">Theme</string>
+    <string name="action_add_folder">New Folder</string>
+    <string name="action_add_file">New File</string>
+    <string name="action_grant_saf">Mount Folder (SAF)</string>
+    <string name="action_pick_file">Open File</string>
+    <string name="security_notice_offline">All file, DEX, resource, and APK operations run strictly locally on your device.</string>
+    <string name="security_warning_signature">Warning: Modifying APK entries invalidates the original cryptographic signature. Re-sign before installing.</string>
+</resources>
